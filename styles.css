@@ -97,6 +97,12 @@
   .guide ul{margin:0 0 12px;padding-left:18px;font-size:13.5px;line-height:1.6}
   .guide li{margin:4px 0}
   .guide .see{margin:0 0 6px;font-size:13px}
+  .gitem{display:grid;grid-template-columns:118px 1fr;gap:16px;padding:16px 0;align-items:start}
+  .gitem + .gitem{border-top:1px solid var(--border)}
+  .gitem h4{margin-top:0}
+  .gimg{display:flex;align-items:center;justify-content:center;background:#f7f8f8;border:1px solid var(--border);border-radius:4px;padding:8px;min-height:118px}
+  .gimg:hover{background:#f0f2f2}
+  .gimg img{display:block;width:auto;height:auto;max-width:100%;max-height:110px}
   .tbl{overflow-x:auto;max-width:100%;margin:8px 0 14px}
   .guide table{width:100%;border-collapse:collapse;font-size:12.5px}
   .guide th,.guide td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--border);vertical-align:top;white-space:nowrap}
@@ -125,5 +131,8 @@
     .guide{padding:14px 13px 18px}
     .guide h2{font-size:17px}
     .guide h3{font-size:14.5px}
+    .gitem{grid-template-columns:84px 1fr;gap:12px}
+    .gimg{min-height:84px;padding:6px}
+    .gimg img{max-height:78px}
     .guide-back{padding:11px 13px}
   }
