@@ -103,6 +103,8 @@
   .gimg{display:flex;align-items:center;justify-content:center;background:#f7f8f8;border:1px solid var(--border);border-radius:4px;padding:8px;min-height:118px}
   .gimg:hover{background:#f0f2f2}
   .gimg img{display:block;width:auto;height:auto;max-width:100%;max-height:110px}
+  .gimg.book{min-height:196px}
+  .gimg.book img{max-height:180px}
   .tbl{overflow-x:auto;max-width:100%;margin:8px 0 14px}
   .guide table{width:100%;border-collapse:collapse;font-size:12.5px}
   .guide th,.guide td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--border);vertical-align:top;white-space:nowrap}
@@ -134,5 +136,7 @@
     .gitem{grid-template-columns:84px 1fr;gap:12px}
     .gimg{min-height:84px;padding:6px}
     .gimg img{max-height:78px}
+    .gimg.book{min-height:130px}
+    .gimg.book img{max-height:120px}
     .guide-back{padding:11px 13px}
   }
